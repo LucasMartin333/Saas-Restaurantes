@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --color-sand: #f3ecdf;
+  --color-paper: #fffdf8;
+  --color-ink: #1b1714;
+  --color-muted: #6d645c;
+  --color-line: #e4d8c6;
+  --color-lake: #0f5c56;
+  --color-lake-dark: #082421;
+  --color-foam: #e5f2f0;
+  --color-sunset: #c65b28;
+  --color-gold: #8a6118;
+  --color-ok: #0d7a45;
+  --color-warn: #a15b10;
+  --color-danger: #9f2430;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--color-sand);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  button, a, input, select, textarea {
+    &:focus-visible {
+      outline: 2px solid var(--color-lake);
+      outline-offset: 2px;
+    }
+  }
+}
+
+@utility field {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  background: white;
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  color: var(--color-ink);
+}
+
+@utility card {
+  background: var(--color-paper);
+  border: 1px solid var(--color-line);
+  border-radius: 1rem;
+}
